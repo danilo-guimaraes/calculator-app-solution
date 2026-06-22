@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <script src="./script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | Calculator App</title>
+</head>
+
+<body class="min-h-dvh place-content-center place-items-center p-4 bg-slate-700 transition-colors duration-200">
+
+    <header id="topo"
+        class="border-0 shadow-2xl flex place-items-center justify-between text-white w-full max-w-md px-10 p-3 bg-blue-950 rounded-t-2xl transition-all duration-200">
+        <h1 class="font-extrabold text-xl">Calc</h1>
+        <div class="flex items-end gap-6 text-white uppercase text-xs tracking-widest font-bold">
+            <span id="themah1">Theme</span>
+
+            <div class="w-18">
+                <div class="flex justify-between px-2 mb-1 text-[10px] text-gray-300">
+                    <span id="themah2">1</span>
+                    <span id="themah3">2</span>
+                    <span id="themah4">3</span>
+                </div>
+
+                <div class="relative flex items-center bg-gray-800 h-6 rounded-full p-1 cursor-pointer">
+                    <input type="radio" name="theme" id="theme1" value="1" checked
+                        class="opacity-0 w-full h-full cursor-pointer z-10">
+                    <input type="radio" name="theme" id="theme2" value="2"
+                        class="opacity-0 w-full h-full cursor-pointer z-10">
+                    <input type="radio" name="theme" id="theme3" value="3"
+                        class="opacity-0 w-full h-full cursor-pointer z-10">
+
+                    <div id="slider-bolinha"
+                        class="absolute bg-red-500 w-4 h-4 rounded-full transition-all duration-200 left-1"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="container-display"
+        class="bg-blue-950 flex text-white w-full max-w-md p-3 place-items-center place-content-center transition-all duration-200">
+        <input id="display" type="text" value="0" readonly
+            class="text-3xl text-end font-bold text-white bg-gray-800 rounded-2xl w-full max-w-sm py-5 px-4 outline-none">
+    </section>
+
+    <section id="calculador"
+        class="bg-gray-800 grid grid-cols-4 w-full max-w-md min-h-96 rounded-b-2xl text-2xl font-bold px-6 py-4 gap-2 transition-all duration-200">
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('7')">7</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('8')">8</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('9')">9</button>
+        <button class="bg-blue-950 hover:bg-blue-900 text-white rounded-2xl p-4 transition-all duration-200 text-lg"
+            onclick="deletar()">DEL</button>
+
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('4')">4</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('5')">5</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('6')">6</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('+')">+</button>
+
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('1')">1</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('2')">2</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('3')">3</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('-')">-</button>
+
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('.')">.</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('0')">0</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('/')">/</button>
+        <button class="bg-amber-50 hover:bg-amber-100 rounded-2xl p-4 transition-all duration-200"
+            onclick="addCaracteres('*')">x</button>
+
+        <button
+            class="col-span-2 bg-blue-950 hover:bg-blue-900 text-white rounded-2xl p-4 transition-all duration-200 text-lg"
+            onclick="reset()">RESET</button>
+        <button class="col-span-2 bg-red-500 hover:bg-red-400 text-white rounded-2xl p-4 transition-all duration-200"
+            onclick="calcular()">=</button>
+    </section>
+
+</body>
+
+</html>
