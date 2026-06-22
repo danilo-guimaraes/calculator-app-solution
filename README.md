@@ -20,7 +20,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [View GitHub Repository](https://github.com/danilo-guimaraes/calculator-app-solution)
-- Live Site URL: [Check Live Preview](https://danilo-guimaraes.github.com/calculator-app-solution)
+- Live Site URL: [Check Live Preview](https://danilo-guimaraes.github.io/calculator-app-solution/)
 
 ## My Process
 
